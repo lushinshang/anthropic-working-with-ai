@@ -28,6 +28,8 @@ Anthropic 在 2026 年 11 月 23 日發表報告〈Working with AI〉：三位�
 | `images/fig-three-paths-zh*.svg`、`fig-reception-zh*.svg` | 本文自繪的 2 張對照圖（桌面與手機版） |
 | `share_post.md` | 分享文 |
 
+公開 repo 裡的點陣圖已轉成 WebP，檔名相同、副檔名為 `.webp`；上表列的是本機原檔。
+
 `research/`（證據帳本、查證紀錄、譯文分段、審稿紀錄）與 `qa/`（版面驗收截圖）只留在本機。
 
 ## 原始資料
