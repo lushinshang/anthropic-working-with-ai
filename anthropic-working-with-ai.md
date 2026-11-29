@@ -29,6 +29,7 @@ sources:
 - 公司挑一段流程、由上而下推自動化，可能讓員工擔心飯碗、覺得被監控，也會遇到專家抗拒，做出來的系統容易過時。把工具發下去等員工自己用，會看到一些有價值的用法，但會卡在各人用的程度不一，以及只做到單一任務的導入。
 - 受訪者描述的最高價值用法，牽涉到實質的組織重組。報告整理出三種重組方式：把職務範圍放寬、把人調去 AI 還做不好的任務、建立讓非工程師也能安全開發與取用資料的共用基礎設施。
 - 作者也寫明了限制：這是質性研究，樣本不具代表性，價值多半是受訪者的自述；上面這些做法也不保證不會有人因 AI 失業。
+- 發表後六天，本文找到 55 個在談這份報告的頁面，多數是 AI 垂直媒體與電子報的轉述；有自己解讀的大約十來篇，主流財經媒體與學者的正式評論還沒找到。
 
 ## 三家律師事務所，同一項技術
 
@@ -216,7 +217,77 @@ AI 把某些任務加速之後，瓶頸會移到別處，有些公司就把人�
 
 最後一段是整份報告最該記住的界線。作者說，這些做法都不保證不會出現 AI 造成的失業，一旦技術衝擊夠大，也取代不了有力的政策回應。但雇主用同一項技術的方式差異這麼大，顯示他們對 AI 怎麼改變工作，多少有決定權。
 
-## 對照來源後的出入，與本文的一點觀察
+## 精華、亮點與限制
+
+這一節是本文對整份報告的判讀，不是報告的原話。
+
+### 精華：同一項技術，結果看組織怎麼接
+
+一句話說完這份報告：**同一項技術交到不同公司手上，結果差很多，而受訪者說價值最高的用法，牽涉實質的組織重組**（圖 1）。被提到最多的瓶頸出在公司內部，客戶疑慮與法規很少被提到（圖 4）。報告的結論也照這個方向收：原型做得快、部署做不快，AI 交出來的成果就會遠低於模型能力暗示的水準。報告同時強調，以目前的模型能力，專家仍然不可少。
+
+### 亮點
+
+- **「沒裁員」和「沒影響」分開來看了。** 58 家裡只有 2 家有職位因自動化消失，卻有三分之二說因為 AI 減少招募，9 家削減外包。影響落在沒被招進來的人與外包人員（許多在境外）身上，這兩群人都不在裁員名單裡。
+- **瓶頸有了排序。** 圖 4 把「卡在哪裡」攤開：排第一的是 AI 產出太多、人檢查不完（49），其次是員工抗拒（43）與需要專家審查（42）。
+- **失敗的例子寫得很具體。** 利益衝突查核 agent 被擱置、審查員不肯加速、多語翻譯功能做好卻沒出貨，還有「替自己釘棺材」那句話。
+- **有一套可以對照的分類。** 由上而下、由下而上、圍繞 AI 重組三條路，加上重組的三種做法，讀者可以拿來對自己公司的現況。
+- **圖 6 的任務流向。** 68 項原本沒有人做的新工作、37 項完全自動化，把「工作被取代」換成了「任務在誰手上移動」這個比較細的問題。
+
+### 限制
+
+報告自己寫明的：
+
+- 樣本為了多樣性而挑，不是隨機抽樣；只有部分受邀公司同意受訪。受訪的全是 Anthropic 的企業客戶，都在美國，也都已經在導入 AI。
+- 價值主要是受訪者的自述，通常沒有 A/B 測試；分類由自動化程式從逐字稿判定；每位受訪者只訪一次，25 到 40 分鐘。
+- 這是質性研究，作者把它定位成提出框架，等後續的量化研究檢驗；文中的做法也不保證不會有人因 AI 失業。
+
+外界評論指出的（出處見下一節）：
+
+- **出報告的是賣方。** 作者任職於 Anthropic，受訪者是它的客戶。Beri、Nimani、Resultsense、Smith 都提醒讀者記得這一點。
+- **報告沒有引用任何一位外包人員的話。** 被削減的那一方沒有出聲（Iacono）。
+- **報告沒有寫訪談的起訖時間。** 模型幾個月就換一代，受訪者評的是哪一代的工具，讀者無從判斷（Smith、Hacker News 留言）。作者之一 Peter McCrory 在 X 上說訪談花了兩個月，但沒有說是哪兩個月。
+- **省下來的時間與收益歸誰，談得很少；報告也沒有談薪資**（Iacono）。Iacono 自己補了一句：這可能是因為訪談本來就沒有問。
+
+本文另外看到的：
+
+- **件數很少。** 「2 家」是兩家公司的說法，算不上比率；「三分之二」報告沒有給出確切家數。這些數字都不能外推到整體企業。
+- **圖 2 裡由員工保留的價值只有 7%**（正文寫十分之一，見〈對照來源後的出入〉）。
+- **重組這條路，本文沒有讀到失敗的例子。** 由上而下與由下而上，報告都寫了做不下去的案例；重組那一節有衝突，例如報表團隊起初抗議，但寫到的都是成功或正在進行的做法。所以報告對重組的描述，比較適合讀成「受訪者認為價值較高的方向」，還不能當成已經驗證的解方。
+- **有幾處數字與轉述對不上**，見〈對照來源後的出入〉。
+
+## 發表六天，外界怎麼讀
+
+報告在 2026 年 11 月 23 日發表。到 11 月 29 日為止，本文用英文、中文、日文、韓文與幾種歐洲語言搜尋，實際開得到、也確認在談這份報告的頁面有 55 個（同一篇文章的轉載與不同語言版本分開計算）。這個數字是下限：搜尋工具涵蓋不到所有網站，X 與 LinkedIn 上的貼文多半開不到，沒有計入。
+
+這 55 個頁面可以分成三群。
+
+**多數是轉述。** 四十多個頁面在摘要報告的數字，來源以 AI 垂直媒體、電子報與新聞彙整站為主，其中有幾個站自己標明內容由 AI 撰寫。由媒體自己整理成篇的報導不多，例如 [The Decoder](https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/)（Matthias Bastian，11 月 25 日）、日本的 [GIGAZINE](https://gigazine.net/news/20261125-anthropic-working-with-ai/)、韓國的 [AI타임스](https://www.aitimes.com/news/articleView.html?idxno=217775)。臺灣找到兩篇：[科技新報](https://technews.tw/2026/11/26/ai-makes-every-end-user-a-developer-with-caveats/)（11 月 26 日）與[動區動趨](https://www.blocktempo.com/anthropic-interviews-58-companies-ai-value-output-few-layoffs-hiring/)（11 月 28 日），兩篇都是整理報告內容。
+
+**有自己解讀的大約十來篇**，作者有個人電子報的寫作者、業界人士，也有機構與媒體：
+
+| 誰寫的 | 讀出什麼 |
+|---|---|
+| [Carlo Iacono](https://hybridhorizons.substack.com/p/what-do-employers-want-from-ai)（Substack，11 月 27 日） | 把報告讀成「雇主想從 AI 得到什麼」的紀錄：員工得到什麼談得很少；多數公司裡「產出變多」和「少招人」是同一個決定；報告沒有引用任何一位外包人員的話 |
+| [Stephen Smith](https://www.smithstephen.com/p/the-ai-layoffs-never-came-your-2031)（Substack，自述訓練過四千多名律師，11 月 24 日） | 從律師事務所的角度讀：省掉資淺人力，等於關掉把新人養成專家的那套機制，而 AI 的產出正需要這些專家來檢查。也提醒樣本偏向軟體與金融、報告沒寫訪談時間、Anthropic 自己賣 AI 工具 |
+| [Rajesh Beri](https://www.beri.net/article/anthropic-working-with-ai-study-58-companies-hiring-freeze-offshore-contractor-cuts-few-layoffs-2027-headcount-plan)（電子報，11 月 24 日） | 認為外包先被砍，至少部分是因為終止一份工作說明書不必付資遣費，也不必依美國法規預先通知。提醒這是廠商研究自己的客戶，應該當成 58 份個案來讀 |
+| [Çelik Nimani](https://www.digjitale.com/p/signal-98-anthropic-says-the-first-ai-cuts-hit-offshore-developers)（電子報，自述創辦過一家對外出售資深開發人力的公司，11 月 24 日） | 從這一行的立場讀：客戶導入自動化時，外部承包商會比正職員工先走。他說樣本小又全是 Anthropic 客戶，應該當成訊號，不能當成普查 |
+| [Resultsense](https://www.resultsense.com/insights/2026-11-27-anthropic-enterprise-interviews-uk-adoption/)（英國，機構署名，11 月 27 日） | 拿英國政府委託的企業 AI 導入調查（3,503 通電話訪問，對象是五人以上的企業）對照：兩份資料都沒看到 AI 造成大規模裁員，但一份看的是已導入者的深度，一份看的是廣度，不能互相替代 |
+| [Steven Saunders](https://ssaundersmedia.substack.com/p/the-future-of-work-decoding-anthropics)（Substack，11 月 25 日） | 對「很少看到因 AI 自動化而裁員」這句話，他諷刺了一句「很好，自己改自己的作業」；但也說報告下筆並不留情 |
+| [Business Punk](https://www.business-punk.com/anthropic-studie-jede-fuenfte-ki-anwendung-bringt-nichts/)（德國，Uli Weißgerber，11 月 25 日；文末標示以 The Decoder 為來源、由 AI 輔助撰寫） | 在自己的短評裡說，報告推翻了「AI 敗在技術不好」的說法，問題出在把新工具塞進舊階層的組織；企業是否真的願意改造職務與流程，還有待觀察 |
+| [爱范儿](https://www.ifanr.com/1691748)（中國，張子豪，11 月 26 日） | 站在員工這邊讀：少加一點班、多休息一會兒，哪怕只是早點下班去遛狗，也該是 AI 帶來的紅利 |
+
+**社群討論可以確認的只有一處。** [Hacker News 的討論串](https://news.ycombinator.com/item?id=50634734)在本文查看時（11 月 29 日）有 91 分、79 則留言，其中不少在談開源模型與 Anthropic 的前景，和報告內容關係不大。針對報告的留言裡，各有一兩位提到這幾點：樣本是挑過的付費客戶，「比較像銷售文件，不像研究」；過去兩年不少裁員其實就是拿 AI 當理由；報告沒寫訪談在何時、歷時多久，而不同世代模型做出來的東西差很多；把 QA 併進「一人包辦」的職務，QA 這項職能就會消失。也有人肯定 Anthropic 至少把這些資料公開出來。
+
+沒找到的也要說清楚：
+
+- **主流財經與新聞媒體**：Reuters、Bloomberg、華爾街日報、金融時報、紐約時報、經濟學人等，本文都沒有找到針對這份報告的報導。這些網站有幾家無法指定網域搜尋，所以只能說沒找到，不能說沒有報導。搜尋結果裡有一篇 Forbes 專欄的網址，但頁面開不到，無法確認內容。
+- **學者與研究機構**：沒有找到任何經濟學者或勞動研究者的正式評論。報告引用的幾位研究者、常評論 AI 與工作的幾份知名電子報，到 11 月 29 日都沒有找到提及這份報告的文章。搜尋結果裡另有一兩則學者的 X 貼文，本文開不到，沒有計入，也不引用。
+- **作者與 Anthropic 官方**：只確認到一則，是作者之一 Peter McCrory 在 11 月 23 日的 X 貼文，介紹這份報告並說他們花了兩個月訪談 58 家客戶；本文是在 GIGAZINE 報導嵌入的貼文裡讀到的。其他作者與官方帳號的發文沒有找到。
+- **被談論的那一方**：受訪企業、被削減的外包業者，沒有找到任何公開回應。
+
+整體看下來，發表後第一週的討論，多數在轉述「很少裁員、但少招人」這個結論。有自己觀點的評論不多，各有各的切入點：新人怎麼養成、外包為什麼先走、省下的時間歸誰。其中多數都附帶同一個提醒：這是賣方對自己客戶的訪談。
+
+## 對照來源後的出入
 
 報告的說法有連到外部研究或 Anthropic 自家文件的，本文盡量開啟來源核對。開得到原文的項目裡，下面三處和報告的轉述有出入：
 
@@ -229,8 +300,6 @@ AI 把某些任務加速之後，瓶頸會移到別處，有些公司就把人�
 報告引用的其他學術文獻，有幾篇本文只取得書目或摘要，沒有核對內文，例如 Paul David 1990 年的論文；文中提到時都照報告的轉述。
 
 報告內部另有兩處數字要分清楚。正文說受訪者詳述到可以分類的軟體有 100 件，圖 3 統計的是 140 件，報告沒有說明兩個數字的差別。員工自己留下的價值，圖 2 是 7%，正文寫的是十分之一。
-
-最後是本文的一點觀察，報告沒有這樣說：由上而下與由下而上，報告都寫了失敗的例子；重組這一路，寫到的都是成功或正在進行的案例。所以報告對重組的描述，比較適合讀成「受訪者認為價值較高的方向」，還不能當成已經驗證的解方。
 
 ## 讀完可以帶回團隊的事
 
@@ -251,6 +320,7 @@ AI 把某些任務加速之後，瓶頸會移到別處，有些公司就把人�
 - 查證：Claude Sonnet 分三路開啟報告引用的來源頁面並抄錄原文，撰稿的模型再對關鍵項目重新開頁複核。採計原則是每項說法都要開得到來源原文；開不到或對不上的，在文中標明、照報告轉述或不寫。
 - 分析角度：另由 Claude Opus 以 AI 應用的分析框架寫了一份撰稿備忘。文中標明是本文的觀察或延伸的段落屬於這一類，不是報告的主張。
 - 審稿：由沒有參與撰稿的 Claude Sonnet 分別審查事實與文字，修稿後再由另一個 Claude 模型複查。
+- 外界反應：Claude Sonnet 分六路依語言與媒體類型搜尋並開頁記錄，撰稿的模型再把每個網址重新開過一次，並由另一個 Claude Sonnet 把文中對各作者的轉述逐句對回頁面文字，有出入的已修正。X、LinkedIn 等開不到的貼文沒有計入；唯一引用的一則 X 貼文，是在 GIGAZINE 的報導頁面裡讀到的。〈精華、亮點與限制〉與〈發表六天，外界怎麼讀〉兩節在導讀發布後於同一天增補。
 - 圖片：圖 1 到圖 6 是報告原圖的繁中翻譯版，由 Codex（`codex exec`）依本文定稿的英中對照表，把原圖上的英文換成繁體中文，資料圖形未更動；原圖版權屬 Anthropic 與原作者。封面是 AI 生成的示意插畫。
 
 ## 來源清單
@@ -263,4 +333,5 @@ AI 把某些任務加速之後，瓶頸會移到別處，有些公司就把人�
 - [Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI](https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf)，Anders Humlum、Emilie Vestergaard，RFBerlin Discussion Paper 078/26，2026 年。
 - [AI-Native Firms](https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf)，Hyunjin Kim、Rembrand Koning，HBS Working Paper 26-090，2026 年 6 月 9 日。報告談 AI 原生新創雇用較少員工時引用；摘要寫 AI 原生公司比同產業、同期的非 AI 新創小 25%。
 - [Artificial Intelligence in the Firm: Bottlenecks in Software Production](https://fion.ac/jellyfish.pdf)，Fiona Chen、James Stratton，哈佛大學，2026 年 11 月 19 日版。
+- 外界評論與報導（皆於 2026 年 11 月 29 日開啟）：[Carlo Iacono](https://hybridhorizons.substack.com/p/what-do-employers-want-from-ai)、[Stephen Smith](https://www.smithstephen.com/p/the-ai-layoffs-never-came-your-2031)、[Rajesh Beri](https://www.beri.net/article/anthropic-working-with-ai-study-58-companies-hiring-freeze-offshore-contractor-cuts-few-layoffs-2027-headcount-plan)、[Çelik Nimani](https://www.digjitale.com/p/signal-98-anthropic-says-the-first-ai-cuts-hit-offshore-developers)、[Resultsense](https://www.resultsense.com/insights/2026-11-27-anthropic-enterprise-interviews-uk-adoption/)、[Steven Saunders](https://ssaundersmedia.substack.com/p/the-future-of-work-decoding-anthropics)、[Business Punk](https://www.business-punk.com/anthropic-studie-jede-fuenfte-ki-anwendung-bringt-nichts/)、[爱范儿](https://www.ifanr.com/1691748)、[The Decoder](https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/)、[GIGAZINE](https://gigazine.net/news/20261125-anthropic-working-with-ai/)、[AI타임스](https://www.aitimes.com/news/articleView.html?idxno=217775)、[科技新報](https://technews.tw/2026/11/26/ai-makes-every-end-user-a-developer-with-caveats/)、[動區動趨](https://www.blocktempo.com/anthropic-interviews-58-companies-ai-value-output-few-layoffs-hiring/)、[Hacker News 討論串](https://news.ycombinator.com/item?id=50634734)。這些是個人電子報、垂直媒體與社群討論，作者身分依各頁面自述。
 - [The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox](https://www.jstor.org/stable/2006600)，Paul A. David，American Economic Review 80(2)，1990 年。本文未取得內文，只照報告的轉述。
