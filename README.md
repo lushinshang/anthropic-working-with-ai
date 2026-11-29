@@ -13,7 +13,7 @@ Anthropic 在 2026 年 11 月 23 日發表報告〈Working with AI〉：三位�
 - 審稿：由沒有參與撰稿的 Claude Sonnet 分別審查事實與文字，修稿後再由另一個 Claude 模型複查。
 - 潤稿：最後由 Claude Opus 依降低 AI 腔的改稿準則並參考 AI 應用的分析框架潤稿、標示重點；事實、數字、引言與連結未更動。
 - 外界反應（發布當天增補）：Claude Sonnet 分六路搜尋報告發表後六天內的評論與報導，撰稿的模型把每個網址重新開過，另一個 Claude Sonnet 逐句核對轉述；到 2026-11-29 開得到並確認的頁面有 55 個。
-- 圖片：圖 1 到圖 6 是報告原圖的繁中翻譯版，由 Codex（`codex exec`）依定稿的英中對照表把圖上的英文換成繁體中文，資料圖形未更動；封面是 AI 生成的示意插畫。
+- 圖片：圖 1 到圖 6 是報告原圖的繁中翻譯版，由 Codex（`codex exec`）依定稿的英中對照表把圖上的英文換成繁體中文，資料圖形未更動；封面與 4 張含文字的示意插畫由 Codex 生圖，圖內文字由本文指定並逐字核對；另有 2 張對照圖由程式繪製。後 6 張都是本文所加，不是報告的原圖。
 
 ## 檔案
 
@@ -24,6 +24,8 @@ Anthropic 在 2026 年 11 月 23 日發表報告〈Working with AI〉：三位�
 | `translation-zh.html` | 非官方繁中全文譯文頁 |
 | `images/fig1-zh.png` … `fig6-zh.png` | 報告圖 1 到圖 6 的繁中翻譯版 |
 | `images/hero-16x9.png`、`hero-9x16.png`、`og-hero.jpg` | 封面與分享預覽圖 |
+| `images/art-*-16x9.png`、`art-*-9x16.png` | 4 張含文字的 AI 示意插畫（橫式與直式） |
+| `images/fig-three-paths-zh*.svg`、`fig-reception-zh*.svg` | 本文自繪的 2 張對照圖（桌面與手機版） |
 | `share_post.md` | 分享文 |
 
 `research/`（證據帳本、查證紀錄、譯文分段、審稿紀錄）與 `qa/`（版面驗收截圖）只留在本機。
