@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>同一項技術，三種結局：Anthropic 訪談 58 家企業客戶，看 AI 怎麼改變工作</title>
+<meta name="description" content="Anthropic〈Working with AI〉（2026-11-23）深度導讀：66 場訪談、58 家企業客戶；價值多半來自做更多而少見裁員，由上而下與由下而上各自卡在哪裡，受訪者說價值最高的用法為什麼牽涉組織重組。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="同一項技術，三種結局：Anthropic 訪談 58 家企業客戶，看 AI 怎麼改變工作">
+<meta property="og:description" content="Anthropic〈Working with AI〉（2026-11-23）深度導讀：66 場訪談、58 家企業客戶；價值多半來自做更多而少見裁員，由上而下與由下而上各自卡在哪裡，受訪者說價值最高的用法為什麼牽涉組織重組。">
+<meta property="og:image" content="https://lushinshang.github.io/anthropic-working-with-ai/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="封面插畫：三條從同一個起點分岔出去的路，分別通往機械手臂處理文件的輸送帶、幾張各自獨立的辦公桌，以及一張幾個人圍著發光幾何體討論的圓桌。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="同一項技術，三種結局：Anthropic 訪談 58 家企業客戶，看 AI 怎麼改變工作">
+<meta name="twitter:description" content="Anthropic〈Working with AI〉（2026-11-23）深度導讀：66 場訪談、58 家企業客戶；價值多半來自做更多而少見裁員，由上而下與由下而上各自卡在哪裡，受訪者說價值最高的用法為什麼牽涉組織重組。">
+<meta name="twitter:image" content="https://lushinshang.github.io/anthropic-working-with-ai/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/anthropic-working-with-ai/">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+<style data-theme>
+/* theme: annual-report */
+:root{--bg:#f7f4ee;--surface:#fcfaf6;--ink:#111c2d;--muted:#4b5668;--line:#ded7c9;--accent:#8f6620;--accent-ink:#765315;--note:#f0ebe1;--code:#ebe5d8;--link:#194a7a;--card:#f8f3e8;--card-line:#d6c39e;--shadow:0 10px 30px rgba(17,28,45,.07);--th-signal:#8f6620;--th-on-accent:#ffffff;--th-font-body:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif;--th-font-display:"Songti TC","STSong","Noto Serif TC","PMingLiU","Apple LiSung",Georgia,"Times New Roman",serif;--th-font-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;--th-radius:6px;--th-radius-card:8px;--th-radius-note:8px;--th-radius-code:5px;--th-h2-bar-w:0px;--th-h1-size:clamp(1.72rem,1.22rem + 2.15vw,2.85rem);--th-h1-weight:700;--th-h1-spacing:-0.015em;--th-h1-line:1.28;}
+@media (prefers-color-scheme: dark){:root{--bg:#0c1421;--surface:#121d2f;--ink:#eee9df;--muted:#9fadc0;--line:#22324a;--accent:#d4a957;--accent-ink:#e5be74;--note:#132033;--code:#1a2940;--link:#8cc2ec;--card:#142134;--card-line:#493f2b;--shadow:0 12px 34px rgba(0,0,0,.42);--th-signal:#d4a957;--th-on-accent:#0c1421;}}
+.skip{color:var(--th-on-accent)}
+body{font-family:var(--th-font-body)}
+h1,h2,h3{font-family:var(--th-font-display)}
+code,.mermaid-scroll pre{font-family:var(--th-font-mono)}
+h2{margin-left:0;padding-left:0;border:0}
+header.hero{text-align:center}
+h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
+figure img,.mermaid-scroll,.table-scroll,.lane{border-radius:var(--th-radius)}
+section.summary-card{border-radius:var(--th-radius-card)}
+aside.note{border-radius:var(--th-radius-note)}
+code{border-radius:var(--th-radius-code)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="三十秒版">重點</a></li><li><a href="#sec-2" title="三家律師事務所，同一項技術">開場</a></li><li><a href="#sec-3" title="這份報告怎麼做的">方法</a></li><li><a href="#sec-4" title="價值從哪裡來：多半是做更多">價值</a></li><li><a href="#sec-5" title="由上而下的自動化：動到招募與外包，也很脆弱">由上而下</a></li><li><a href="#sec-6" title="由下而上的實驗：有亮點，接不起來">由下而上</a></li><li><a href="#sec-7" title="圍繞 AI 重組：三種做法">重組</a></li><li><a href="#sec-8" title="報告的結論，與作者寫明的界線">結論</a></li><li><a href="#sec-9" title="對照來源後的出入，與本文的一點觀察">對照</a></li><li><a href="#sec-10" title="讀完可以帶回團隊的事">啟示</a></li><li><a href="#sec-11" title="製作說明：這篇導讀由 AI 模型完成">製作說明</a></li><li><a href="#sec-12" title="來源清單">來源</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">深度導讀</p>
+<h1>同一項技術，三種結局：Anthropic 訪談 58 家企業客戶，看 AI 怎麼改變工作</h1>
+<p class="lede">Anthropic 報告〈Working with AI〉深度導讀：價值多半來自做更多、由上而下與由下而上各卡在哪裡、高價值的用法為什麼牽涉組織重組</p>
+<p class="byline">整理：2026-11-29　資料截至 2026-11-29</p>
+</header>
+<main id="main"><article>
+<figure class="hero-figure"><picture><source media="(max-width: 640px)" srcset="images/hero-9x16.webp"><img src="images/hero-16x9.webp" alt="封面插畫：三條從同一個起點分岔出去的路，分別通往機械手臂處理文件的輸送帶、幾張各自獨立的辦公桌，以及一張幾個人圍著發光幾何體討論的圓桌。" width="1672" height="941" loading="eager" style="--ar-d:1672/941;--ar-m:941/1672" tabindex="0" role="button" aria-label="放大圖片：封面插畫：三條從同一個起點分岔出去的路，分別通往機械手臂處理文件的輸送帶、幾張各自獨立的辦公桌，以及一張幾個人圍著發光幾何體討論的圓桌。"></picture><figcaption>封面為 AI 生成的示意插畫，圖中沒有文字。</figcaption></figure>
+<aside class="note"><p>本導讀的分析與撰稿由 AI 模型完成，不是人類分析，也沒有經過人工逐句校稿。翻譯、查證、審稿與圖片翻譯同樣由 AI 模型分工完成，分工見文末〈製作說明〉；完整繁中譯文見<a href="translation-zh.html">譯文頁</a>。本文以報告原文為主要依據，其他來源見文末清單；若有出入，請以來源為準。</p></aside>
+<section class="summary-card" aria-labelledby="sec-1">
+<h2 id="sec-1">三十秒版</h2>
+<ul><li>Anthropic 的三位作者在 2026 年 11 月 23 日發表〈<a href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener noreferrer">Working with AI</a>〉：他們和 58 家 Anthropic 企業客戶做了 66 場訪談，問這些公司怎麼導入 AI、卡在哪裡、工作怎麼跟著改。</li><li>受訪者說，AI 帶來的價值多半是「做更多」，較少是「省成本」。訪談裡很少看到因 AI 自動化而裁掉國內員工的例子，但三分之二的公司說因為 AI 減少了招募，另有 9 家砍掉外包，其中許多是境外外包。</li><li>公司挑一段流程、由上而下推自動化，可能讓員工擔心飯碗、覺得被監控，也會遇到專家抗拒，做出來的系統容易過時。把工具發下去等員工自己用，會看到一些有價值的用法，但會卡在各人用的程度不一，以及只做到單一任務的導入。</li><li>受訪者描述的最高價值用法，牽涉到實質的組織重組。報告整理出三種重組方式：把職務範圍放寬、把人調去 AI 還做不好的任務、建立讓非工程師也能安全開發與取用資料的共用基礎設施。</li><li>作者也寫明了限制：這是質性研究，樣本不具代表性，價值多半是受訪者的自述；上面這些做法也不保證不會有人因 AI 失業。</li></ul>
+</section>
+<h2 id="sec-2">三家律師事務所，同一項技術</h2>
+<p>報告用三家律師事務所開場。</p>
+<p>第一家是中型事務所。收發室多年來照同一套流程處理信件：掃描、打開 PDF、看一眼、另存新檔、改檔名、歸到事務所的文件系統，一封信五分鐘。有一天，一位資深開發人員到收發室看他們怎麼處理信件，一個月後做出一套 AI 系統，最後簡化成兩次 API 呼叫（程式向外部服務發出的兩次請求）：依第一頁替文件命名，再把它放進文件系統裡該去的位置。收發室的同事「看傻了」。</p>
+<p>第二家事務所希望 AI 成為全所的「第二個大腦」，卻一直沒辦法讓每個人都用得好。寄給潛在被告的催告函裡滿是破折號，偶爾還有錯；自己動手做應用程式的律師，老是被 AI 憑空編出來、其實不存在的選單和按鈕卡住；有人擔心保密與資料安全，有人說自己沒空搭這班「AI 列車」。少數重度使用者則用 AI 產出的文字淹沒同事，隨手就把 Claude 寫的七頁指示寄給 IT 團隊。</p>
+<p>第三家很早就導入，使用率也高。早期專案之一是 AI 計時系統，省掉律師記錄計費工時的工夫。IT 人員有一部分工作被自動化，他們轉去建置安全的基礎設施，讓全所的應用程式有地方放、給 AI 的背景資料有人管。接著事務所發現，某些法律文件的初稿不再需要受雇律師來寫。問題跟著來了：沒寫過初稿，受雇律師怎麼分得出初稿的好壞？事務所於是設計了新流程，要求資淺律師拿著 AI 寫的初稿，和一位資深律師兩兩一組，一起批改。</p>
+<p>同一個產業、同一項技術，三種結局。作者的歸納是：第一家把一段工作流程自動化，效率提高了，收發人員卻有被取代的風險；第二家卡在讓大家真正用起來這一關，沒有人被取代，但事務所原本可以得到的生產力也打了折扣；<strong>第三家重組了工作而沒有裁掉任何職位，因為要把技術用好，本來就得把人調去做新的任務</strong>。</p>
+<p>報告後面依序談三種常見的導入方式：由上而下的自動化、由下而上的實驗、圍繞 AI 重組。本文把它們和這三家事務所對著讀。</p>
+<h2 id="sec-3">這份報告怎麼做的</h2>
+<p>作者在美國做了 66 場面對面的視訊訪談，每場 25 到 40 分鐘，對象來自 58 家公司，從高階主管、主管到不帶人的專業職（報告稱為個人貢獻者）都有。公司的範圍很廣：AI 原生新創與百年老店、製造業與科技業、結構工程師、牙醫、會計師、避險基金、律師事務所、私募股權、物業管理、貨運公司、出版社。它們都是 Anthropic 的客戶，但許多也用別家的 AI 工具。</p>
+<p>有幾件事，讀後面的數字時要放在心上，這些都是報告自己寫明的：</p>
+<ul><li>樣本是為了多樣性挑的，不是隨機抽樣，不代表美國經濟，也不代表 Anthropic 的客戶整體；受邀的公司只有一部分同意受訪。</li><li>「價值」主要是受訪者的質性描述，通常沒有 A/B 測試或其他量化評估。</li><li>使用案例、瓶頸、組織變革的程度，是用自動化程式從訪談逐字稿分類出來的。</li><li>訪談匿名，文中的人名都是化名。作者把這份研究定位成提出故事與框架，留待後續的量化研究檢驗。</li><li>下面出現的「5 家」「三分之二」，指的都是這 58 家裡的情況。</li></ul>
+<h2 id="sec-4">價值從哪裡來：多半是做更多</h2>
+<p>受訪者提到的 AI 用途五花八門，從診所之間轉介病人時來回收發傳真，到讀 1800 年代的地契都有。做這些事的是 agent，也就是能接下任務、自己操作軟體、一步步把事情做完的 AI 程式。不過多數時候，agent 在寫程式。受訪者講得夠細、可以分類的 100 件 AI 寫出來的軟體裡，80% 是把原本手動的工作自動化，20% 是取代既有的軟體，其中不少原本是向外部廠商買的。</p>
+<p>作者把受訪者詳談過的將近 300 個 AI 應用（某一家公司裡的某一個具體用途算一個）畫成圖 1：橫軸是這個應用牽動了多少組織變革，縱軸是受訪者自述的價值。</p>
+<figure class="section-figure"><img src="images/fig1-zh.webp" alt="散佈圖：橫軸是組織變革的程度，從只改變個人習慣到多個職務完全合併；縱軸是受訪者自述的價值。將近 300 個點呈現正相關，簡報、臨時性資料分析等應用落在左下，文件審查、coding agent 合併職務等落在右上。" width="1920" height="1563" loading="lazy" style="--ar-d:1920/1563" tabindex="0" role="button" aria-label="放大圖片：散佈圖：橫軸是組織變革的程度，從只改變個人習慣到多個職務完全合併；縱軸是受訪者自述的價值。將近 300 個點呈現正相關，簡報、臨時性資料分析等應用落在左下，文件審查、coding agent 合併職務等落在右上。"><figcaption>圖 1：各家公司的 AI 應用，依自述價值與組織變革程度排列。原圖出自〈Working with AI〉圖 1，圖內文字由 AI 翻成繁體中文，資料未更動。</figcaption></figure>
+<p>圖上的相關係數是 +0.39。做簡報、臨時性的資料分析這類輕量用途，許多可以直接放進現有的組織，但最簡單的那些應用，也有許多被受訪者評為價值偏低。<strong>價值較高的部署，往往要動到流程或職務</strong>：例如工程師每一次提交程式修改（commit）都交給 AI 審查，或是行銷主管不再一份一份設計文件，改成維護一份寫著品牌規範、給 AI 讀的說明檔（skill.md）。</p>
+<p>為什麼價值最高的應用會帶來明顯的組織變革？報告給了幾種情況。有時是 AI 要成功，結構得先改，例如政策條文得先寫清楚，agent 才能嚴格照著審。有時是初步成功讓大家想改得更大。還有一種是成功逼出下游的變化：一家商用不動產公司的員工開始自己寄出給客戶的文件，卻因此繞過了「對外資料要先經過行銷部門」的公司規定。IT 總監說，好消息是多了一個客戶，壞消息是標準作業程序開始鬆動。</p>
+<p>那麼「價值」具體是什麼？圖 2 把受訪者說得出效益落在哪裡的應用分了類。</p>
+<figure class="section-figure"><img src="images/fig2-zh.webp" alt="橫條圖：受訪者描述的 AI 價值類型。產出增加占 55%，其中品質提升 14%、既有工作加速 11%、新的內部工具 10%；成本降低占 19%，其中減少招募 11%、削減外包 6%、裁員 2%；由員工保留占 7%；沒有價值占 19%。" width="1920" height="1484" loading="lazy" style="--ar-d:1920/1484" tabindex="0" role="button" aria-label="放大圖片：橫條圖：受訪者描述的 AI 價值類型。產出增加占 55%，其中品質提升 14%、既有工作加速 11%、新的內部工具 10%；成本降低占 19%，其中減少招募 11%、削減外包 6%、裁員 2%；由員工保留占 7%；沒有價值占 19%。"><figcaption>圖 2：不同類型的 AI 價值在訪談中出現的比例。原圖出自〈Working with AI〉圖 2，圖內文字由 AI 翻成繁體中文，資料未更動。</figcaption></figure>
+<p><strong>55% 的應用是讓公司產出變多，只有 19% 是降低成本</strong>。產出增加的這一塊，大約一半是把既有工作做得更快、更多，另一半是提升品質或做出新產品。報告舉的例子有：醫療集團用 AI 事先估算病人扣掉保險後要自付多少；商用不動產經理替潛在租戶做出掛上對方品牌的空店面示意圖；牙科公司推出下班後的 AI 接聽服務，病人半夜打來不再只能留言。</p>
+<p>圖上還有兩塊值得看。一塊是 19% 的應用被歸為「沒有價值」：卡在瓶頸、效益耗在審查上，或還在試行、效益尚不明確。另一塊是員工自己留下的價值，圖上是 7%：工作變得比較愉快，或單純少做一點。一位營建公司的主管說，工作又可以是件快樂的事。有些主管就沒那麼高興，一位高階主管抱怨員工把靠 AI 得到的成果藏起來，因為他們想拿那每週 10 小時去遛狗。</p>
+<h2 id="sec-5">由上而下的自動化：動到招募與外包，也很脆弱</h2>
+<p>第一種導入方式，是公司挑一段工作流程，由上而下推一套自動化方案。就業上的影響主要出現在這裡。</p>
+<h3>很少裁員，但很多公司不招人了</h3>
+<p>報告用法務助理馬克（化名）的故事開場。他很少被叫進合夥人的辦公室，這次一進去就是兩位持有事務所股權的合夥人，說要「談談他用 AI 的情況」。他早就認定模型繼續進步下去，自己的工作就要走到盡頭。</p>
+<p>這種恐懼有現實的影子。有主管談到解僱不肯用 AI 的員工，一位工程部門的高階主管說，幾個一開始極度反 AI 的人後來有往前挪一點，但挪得不夠，最後還是請他們走了。就連重度使用者也睡不好：一位營運經理凌晨三點醒來，擔心自己的職涯，問 Claude 怎麼讓自己和 AI 做得到的事有所區隔。</p>
+<p>但報告說這些是少數。把訪談裡的數字排在一起：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">訪談中提到的情況</th><th scope="col">家數（共 58 家）</th></tr></thead><tbody><tr><td data-label="訪談中提到的情況">把不肯用 AI 的員工請走</td><td data-label="家數（共 58 家）">5 家</td></tr><tr><td data-label="訪談中提到的情況">AI 自動化讓一個職位完全消失、有人因此失去工作</td><td data-label="家數（共 58 家）">2 家</td></tr><tr><td data-label="訪談中提到的情況">因為 AI 而增加招募（主要是 AI 導入職務與 IT 支援）</td><td data-label="家數（共 58 家）">10 家</td></tr><tr><td data-label="訪談中提到的情況">因為 AI 而減少招募</td><td data-label="家數（共 58 家）">三分之二</td></tr><tr><td data-label="訪談中提到的情況">削減外包（軟體開發、客服、法務、各種後勤職能）</td><td data-label="家數（共 58 家）">9 家</td></tr></tbody></table></div>
+<p><strong>減少招募是最普遍的影響</strong>。一位受訪者說：「我們也許沒在裁員，但也沒在招人。」這些減少招募的情況裡，三分之一是遇缺不補、主動讓部門縮編；多數則是業務成長時，原本該招的人不招了。一家健康管理公司的工程主管說，他們靠買 token（AI 的計費單位，用多少算多少）而不是招人，多了很多產能。</p>
+<p>外包是另一個出口。被砍的外包工作許多早就移到境外，它們是模組化的任務，可以一塊一塊交出去，有時對品質的要求也不高，所以特別容易被取代。一家金融公司縮減了遠超過 100 名境外的資料與開發外包人員；一家軟體公司改用 AI 審合約後，營運主管說他們的法務帳單「完全消失了」。報告的摘要因此提醒，這些縮減可能是國際商業服務業受到衝擊的早期警訊。</p>
+<p>AI 原生新創把這條路走到極端。一位營運長說，他的營運預算 90% 花在 token，10% 花在人。給得出估計的 6 家新創說，沒有 AI 的話，他們平均需要 4 倍的員工。</p>
+<h3>讓主管的 agent 看得懂你的工作</h3>
+<p>由上而下的另一種用法是更緊密地監看員工。一位營運主任每天上班第一件事，是看 AI 產出的報告，上面有他 12 人文件擷取團隊每個人的處理量與錯誤率。另一位營運總監替公司的客服人員設了一套 AI 評核流程：agent 把對話紀錄依幾十個績效面向分類評分，結果送到主管看的儀表板。一位工程部門的高階主管說，以前你要讓主管看得懂你的工作，現在大概得讓主管用的 agent 看得懂。</p>
+<p>受訪的主管對此心情複雜：績效回饋可能更準，但也有人直接稱它是「全景監獄效應」，意思是人知道自己隨時可能被看見。報告在這裡插了一段 Anthropic 自家使用政策的說明，並說他們聽到的監控做法看起來合乎規定，而且不一定是用 Claude 做的。</p>
+<h3>脆弱在哪裡</h3>
+<p>作者認為，這類部署把權力從員工移向高階主管與老闆，卻也容易過時。前面那幾十個客服績效面向，是用一個兩年前的模型打分的，主管並不認真看待。一家律師事務所做了一系列文件管理的自動化，最後留下一些沒什麼人用的「殭屍」應用程式。這些系統多半由外部廠商打造，鎖定特定產業與職能；受訪公司一再提到，模型能力進步讓這類產品過時。一位高階主管形容，這就像對著一個旋轉的鏢靶射飛鏢。</p>
+<p>類似的問題也出在人身上。要把需要深厚專業的知識工作自動化，通常得靠專家來設計提示詞、評估產出，等於請專家親手建造可能取代自己的系統。一位員工講得很直白：「我要是接受這件事，就等於在替自己釘棺材。」</p>
+<p>於是主管遇到阻力。有一家公司用 agent 讀送審文件、把結構化分析交給人工審查，打算讓審查員的產出加倍，並把預計招募的審查員人數砍掉 90% 以上。審查員不買單。一位高階主管問得很實際：審查員現在能做兩倍的案子，可是你要拿什麼讓他們真的做兩倍？公司考慮過發禮物卡。受訪當時，有些審查員每件只花兩分鐘，有些還停在十分鐘以上。</p>
+<p>開場那位把收發室自動化的資深開發人員，後來也碰了壁。營運長交給他更大的專案：用 AI 替事務所查核潛在客戶的利益衝突。他不到一週就做出來了，律師可以用白話請 agent 查核。可是新流程把每一筆可能的衝突留給查核人員自己處理，其中常有以前直接丟給律師的複雜案件。查核人員反彈，agent 被擱置，事務所回到舊流程。</p>
+<h2 id="sec-6">由下而上的實驗：有亮點，接不起來</h2>
+<p>對許多公司來說，裁員與監控都還沒真的發生。馬克走進合夥人辦公室後，聽到的話和他預期的不一樣：合夥人注意到他的催告函寫得比別人好，想知道他怎麼下提示詞。馬克很猶豫，他記得自己說，那是他的獨門祕方，他有自己的流程，而且「請別誤會，我不想跟任何人分享」。</p>
+<p>少數個人用 AI 用得風生水起，是由下而上部署裡反覆出現的畫面。收穫最大的，常是有深厚領域專業的非技術人員。一位會計師用 vibe coding（不自己寫程式碼，用對話請 AI 把軟體做出來）做了一個應用程式，稽核雇主經手的 401(k)（美國的雇主退休金計畫）提撥金是否真的進了該進的投資基金；這件事要比對幾十個系統與業者的付款紀錄，以前要花會計師 80 小時。同事問「這是你做的？」他說：「算是吧，我跟 Claude 說了我需要什麼。」</p>
+<h3>自己做的軟體，省得有限</h3>
+<p>這類成功多半停在個人改得動的範圍。一位不動產公司的投資經理做了交易追蹤工具，取代一套每年 1 萬美元的第三方產品；另一位處理的是一個老舊的 Windows XP 應用程式，原本換掉它要花 25 萬美元。</p>
+<p>但自製軟體要有人審、有人長期維護，算下來可能省得不多。一家大型律師事務所的營運總監本來想自己做儀表板追蹤招募進度，後來想通了：那是小錢，市面上按月付費的現成軟體服務（SaaS）一個月 30、50、頂多 100 美元；用 vibe coding 可以省下這筆錢，但維護成本會上升，還得讓人才經理去維護一個 vibe coding 做出來的儀表板。</p>
+<p>圖 3 是受訪者提到的 140 件 AI 做出來的軟體，依誰做的、做什麼用來分。</p>
+<figure class="section-figure"><img src="images/fig3-zh.webp" alt="泡泡矩陣圖：橫列是軟體作者的職務，分為技術職與非技術職；直欄是軟體用途。工程師做的產品與客戶專案有 38 件、技術基礎設施 18 件；非技術職集中在內部應用程式與儀表板，例如高階主管做了 10 件內部應用程式。" width="1920" height="1774" loading="lazy" style="--ar-d:1920/1774" tabindex="0" role="button" aria-label="放大圖片：泡泡矩陣圖：橫列是軟體作者的職務，分為技術職與非技術職；直欄是軟體用途。工程師做的產品與客戶專案有 38 件、技術基礎設施 18 件；非技術職集中在內部應用程式與儀表板，例如高階主管做了 10 件內部應用程式。"><figcaption>圖 3：用 AI 做出來的軟體，依作者職務與用途分類。原圖出自〈Working with AI〉圖 3，圖內文字由 AI 翻成繁體中文，資料未更動。</figcaption></figure>
+<p>產品功能與技術基礎設施仍然是技術人員的地盤，非技術人員做的集中在內部應用程式與儀表板。報告由此推論，非開發人員做的軟體，大部分仍需要技術人員的支援或基礎設施。</p>
+<h3>瓶頸多半長在組織裡面</h3>
+<p>一次性的專案還會把工作推到組織的其他地方。那個 401(k) 稽核應用程式的原型得交給第三方廠商導入，幾個月後還沒真的上線。一家設備製造商的工程師發現 AI 可以把產品介面上的文字翻成 10 種語言，但公司沒有人能用那些語言接電話，功能最後關掉，根本沒出貨。</p>
+<p>每個人用的程度不一，也會讓沒在用的人付出代價。重度使用者朝組織其他人丟「Claude 手榴彈」，AI 懷疑論者回一句：「各位，我不會讀你們的 AI 郵件。」一位受挫的高階主管說：「一個平庸的工程師加上 AI，是社會的禍害。」</p>
+<p>圖 4 把訪談裡提到的瓶頸全部列出來。</p>
+<figure class="section-figure"><img src="images/fig4-zh.webp" alt="橫條圖：訪談中提到的瓶頸。最多的是產出太多人檢查不完（49）、員工抗拒使用 AI（43）、需要專家審查與測試（42）；最少的是法規（4）、缺乏績效誘因（5）。" width="1920" height="2173" loading="lazy" style="--ar-d:1920/2173" tabindex="0" role="button" aria-label="放大圖片：橫條圖：訪談中提到的瓶頸。最多的是產出太多人檢查不完（49）、員工抗拒使用 AI（43）、需要專家審查與測試（42）；最少的是法規（4）、缺乏績效誘因（5）。"><figcaption>圖 4：從 AI 得到價值的瓶頸。原圖出自〈Working with AI〉圖 4，圖內文字由 AI 翻成繁體中文，資料未更動。原圖沒有標數字的單位，本文依圖說理解為各項在訪談中被提到的次數。</figcaption></figure>
+<p>排最前面的是「產出太多，人檢查不完」，其次是員工抗拒與需要專家審查。相對地，客戶的疑慮與法規很少被當成瓶頸。作者的判讀是：<strong>大部分的瓶頸，看來出在組織內部導入 AI 的過程本身</strong>。</p>
+<p>作者說，這些例子讓人想起 Paul David 筆下那些改裝了電動馬達的工廠廠房，那是解釋「生產力成長為什麼可能落後於技術導入」的<a href="https://www.jstor.org/stable/2006600" target="_blank" rel="noopener noreferrer">經典說法</a>。放到這裡的意思是：不帶人的個別員工只能翻新自己那一小塊，組織的分工沒動。一家投資公司的 AI 負責人說得最傳神：該問的是「你為什麼會收到這封信」，而「Claude，幫我寫這封信」問錯了題目。</p>
+<p>受訪者自己也知道由下而上有極限。一位主管談到用 agent 自動化生產規劃，光是訂產量目標就要採購、物流、製造、業務、規劃等五六個部門給意見，誰有權決定卻沒人說得清。他說，要這些人想像換一種方式做事，沒辦法靠他們自己，得由上而下來。</p>
+<h2 id="sec-7">圍繞 AI 重組：三種做法</h2>
+<p>有沒有別條路，能避開脆弱的自動化，也避開組織吸收不了的個人專案？馬克最後同意把做法分享給合夥人與全所。他等於把自己工作裡最輕鬆的部分自動化了，換來一項新職責：支援事務所的 AI 轉型。</p>
+<p>報告整理出三種互補的重組方式，也就是開場第三家事務所走的那條路。</p>
+<h3>一、把職務範圍放寬</h3>
+<p>讓一個人或一個小團隊對整段工作流程負責，而不只守著一種專業。當程式、法律研究、資料分析、財務模型都做得更快，「整個組織對要做什麼達成共識」可能變得又慢又貴；掌握整段流程的人越少，協調成本越低。一位工程主管說：「兩個人加上 Claude 是最棒的組合……兩個人同意，就直接出貨。」</p>
+<figure class="section-figure"><img src="images/fig5-zh.webp" alt="對照清單：左邊是原本分開的職務，右邊是合併後的一個職務。例如產品經理、設計師、前端、後端、QA 合成一位從頭到尾包辦的開發者；開發潛在客戶、業務代表、客戶成功合成一人負責整個客戶生命週期。" width="1920" height="1165" loading="lazy" style="--ar-d:1920/1165" tabindex="0" role="button" aria-label="放大圖片：對照清單：左邊是原本分開的職務，右邊是合併後的一個職務。例如產品經理、設計師、前端、後端、QA 合成一位從頭到尾包辦的開發者；開發潛在客戶、業務代表、客戶成功合成一人負責整個客戶生命週期。"><figcaption>圖 5：職務範圍擴大的例子。原圖出自〈Working with AI〉圖 5，圖內文字由 AI 翻成繁體中文，資料未更動。</figcaption></figure>
+<p>一家公司把開發潛在客戶、業務代表、客戶成功三個職務合成一個，從頭顧到尾。AI 工具讓一個人跟得上每個環節的細節，也讓交接時流失背景資訊的代價顯得更高。</p>
+<p>報告認為放寬職務還有一個好處：即使工作的一部分被自動化，專家也比較不必擔心失業，因為以目前的模型能力，由 agent 執行的工作流程通常還是要專家投入才建得起來，之後也要持續維護。一位工程師把處理正式環境警示工單的工作自動化了，那原本占他工作很大一塊。上線後兩個月，他讀了 agent 的每一段對話紀錄，調提示詞、修整合、補文件；半年後系統穩了，他仍每兩週抽查一次。這個 agent 後來長成全公司的 Slack agent，他說「公司現在基本上靠它運作」。</p>
+<h3>二、把人調去瓶頸任務</h3>
+<p>AI 把某些任務加速之後，瓶頸會移到別處，有些公司就把人調過去。報告裡那位一開始擔心被 coding agent（專門寫程式的 agent）取代的軟體工程師艾倫（化名）後來接受了：整份工作已經從寫程式變成做決定。一家營建公司的專案經理，以前每天早上打電話給各工地、整理筆記、寫日報給客戶；現在 agent 去問工班、彙整、起草、寄出，專案經理把早上拿來和客戶談更要緊的事。一位技術長把產品經理的重心移到需要品味的部分，他的說法是：「Claude 是很糟的產品經理。」</p>
+<p>對工程師來說，code review（程式碼上線前由別人檢查）成了關鍵瓶頸，報告引的一篇<a href="https://fion.ac/jellyfish.pdf" target="_blank" rel="noopener noreferrer">哈佛研究</a>也有同樣的發現。有的公司把審查自動化，有的讓工程師花更多時間審，還有一家乾脆取消正式的 code review，改成開發人員和 Claude 一起評估程式碼。</p>
+<p>瓶頸會一直移動，因為模型進步的速度快過任何固定的組織規劃。一位人資主管說，等三個月，原本以為 AI 做不到的事就做得到了，整個計畫又得重來。一位技術長說：「要是世界能暫停一分鐘，讓我們把 harness 裝好，那就太好了。」harness 一般指包在模型外面、讓 AI 能穩定做事的那套工具與流程。</p>
+<p>圖 6 把訪談裡提到的每一次任務變動都畫了出來：這項任務以前誰做，現在誰做。</p>
+<figure class="section-figure"><img src="images/fig6-zh.webp" alt="桑基圖：左邊是之前由誰做，右邊是現在由誰做。左邊最大的一塊是原本沒有人做的新增工作 68 項；右邊已自動化、沒有人做的有 37 項，高階主管做的任務從 2 項變成 25 項，領域專業人員從 8 項變成 20 項，境外外包人員從 9 項變成 2 項。" width="1920" height="1571" loading="lazy" style="--ar-d:1920/1571" tabindex="0" role="button" aria-label="放大圖片：桑基圖：左邊是之前由誰做，右邊是現在由誰做。左邊最大的一塊是原本沒有人做的新增工作 68 項；右邊已自動化、沒有人做的有 37 項，高階主管做的任務從 2 項變成 25 項，領域專業人員從 8 項變成 20 項，境外外包人員從 9 項變成 2 項。"><figcaption>圖 6：各職務之間的任務重新分配。紅色是軟體工程職務，藍色是其他知識工作，灰色是 AI 帶來的新任務。原圖出自〈Working with AI〉圖 6，圖內文字由 AI 翻成繁體中文，資料未更動。</figcaption></figure>
+<p>左邊最大的一塊是「原本沒有人做」的新工作，有 68 項；右邊完全自動化、不再有人做的是 37 項。新任務長這樣：會計師替 AI 財務 agent 的產出打分數、行銷主管修改品牌 skill 的提示詞、IT 決定哪些非開發人員做的應用程式可以上線、客戶體驗經理建立合成客戶來試提案。</p>
+<p>幾家最大的受訪公司說，他們正在有系統地盤點員工技能、追蹤人力需求的變化。一家人資服務公司把審核福利資格的團隊工作自動化之後，整個團隊轉去做以前沒有資源做的客戶服務。報告說，這類調派可以讓自動化不至於走到裁員。</p>
+<h3>三、建立共用的基礎設施</h3>
+<p>第三種做法是把底層鋪好，讓非技術人員做應用程式時不會開出資安漏洞，也不必事事靠工程師維護。一位資料安全部門的高階主管說，現在每個員工都是開發人員，可以被攻擊的入口每天都在增加。</p>
+<p>報告說，最重要的共用基礎設施或許是公司的資料。一家貨運公司建了 agent 讀得到的資料倉儲，各部門主管開始自己做分析；以前這類需求要排進商業智慧（BI，負責報表與分析）或資料科學團隊的佇列，有時一等就是一兩年。另一家公司的業務團隊自己把業務與財務資料串起來：「誰都能做，所以現在大家都在做。」</p>
+<p>把資料開放給整個組織，權力可能往下移。一家公司的報表團隊一開始抗議，說得擋住 Claude 取用資料，因為大家開始自己做他們平常在做的報表。最後支持 AI 的一方勝出，報表與商業智慧團隊的工作從製作報表，變成提供建議與洞見。</p>
+<p>作者的觀察是：同一套資料與 AI 工具，可以讓高階主管更能監看員工，也可以讓員工在組織裡更有施力點；訪談顯示，組織怎麼設定這些工具，例如誰能取用資料，可以把它推向讓員工更有力量的那一邊。</p>
+<h2 id="sec-8">報告的結論，與作者寫明的界線</h2>
+<p>結論先收在瓶頸上。一位高階主管說，你離錢越近，模型就越難把那份工作做好。如果做原型很快但部署不快，生產很快但行銷很慢，AI 實際交出來的成果，就會遠低於模型評測與能力所暗示的水準。</p>
+<p>對在 AI 旁邊工作的人，兩種常見做法各有代價：由上而下，自動化與監控有削弱員工的風險；由下而上，組織各處速度不一，員工或團隊之間的表現會拉開差距。作者認為，圍繞 AI 重組的公司同時處理了這兩邊的問題，共通的做法是<strong>把人的工作移向 AI 還做不到的任務</strong>。以目前的模型能力，專家對建立與審查 AI 工作流程仍然關鍵；人際與策略性的任務是眼下最需要人的瓶頸，但細節會隨著模型進步繼續變。</p>
+<p>雇主可以怎麼做？作者從訪談歸納出三點。有些公司已經把 AI 帶來的收益分給員工，用來改善工作品質、減輕繁瑣的工作，這也可能讓員工更願意貢獻專業來重新設計流程。承諾內部調派的公司，必須提前規劃這些人能去哪裡。公司也可以讓員工，包括非技術人員，廣泛取得資料與基礎設施。作者還點名自己：像 Anthropic 這樣的模型開發者，必須提供企業客戶訓練與協助。</p>
+<p>最後一段是整份報告最該記住的界線。作者說，這些做法都不保證不會出現 AI 造成的失業，一旦技術衝擊夠大，也取代不了有力的政策回應。但雇主用同一項技術的方式差異這麼大，顯示他們對 AI 怎麼改變工作，多少有決定權。</p>
+<h2 id="sec-9">對照來源後的出入，與本文的一點觀察</h2>
+<p>報告的說法有連到外部研究或 Anthropic 自家文件的，本文盡量開啟來源核對。開得到原文的項目裡，下面三處和報告的轉述有出入：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">報告的說法</th><th scope="col">來源寫的</th></tr></thead><tbody><tr><td data-label="報告的說法">丹麥一項調查發現，靠 AI 聊天機器人省下時間的員工，約 10% 說自己多休息或多了閒暇</td><td data-label="來源寫的"><a href="https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf" target="_blank" rel="noopener noreferrer">Humlum 與 Vestergaard 的論文</a>寫的是「少於 10%」；85% 的人把省下的時間拿去做其他工作</td></tr><tr><td data-label="報告的說法">先前對 Claude Code 使用情形的研究發現，非技術專家的任務成功率最高</td><td data-label="來源寫的"><a href="https://www.anthropic.com/research/claude-code-expertise" target="_blank" rel="noopener noreferrer">該研究</a>寫的是領域專業越高、成功率越高；軟體相關職業約 30% 的工作階段達到可驗證的成功，其他職業約 26%，管理類職業最高、略高於軟體工程</td></tr><tr><td data-label="報告的說法">依 Anthropic 使用政策，員工監控及其範圍須向員工揭露，且限於雇主的系統，並以資安、安全、後勤或法遵為目的</td><td data-label="來源寫的"><a href="https://www.anthropic.com/legal/aup" target="_blank" rel="noopener noreferrer">現行使用政策</a>（2026 年 11 月 12 日生效）把評估員工績效列為高風險用途，要求合格人員審查並告知當事人用了 AI，這部分與報告相符；針對員工監控的這段文字，本文在現行條文裡沒有找到</td></tr></tbody></table></div>
+<p>報告引用的其他學術文獻，有幾篇本文只取得書目或摘要，沒有核對內文，例如 Paul David 1990 年的論文；文中提到時都照報告的轉述。</p>
+<p>報告內部另有兩處數字要分清楚。正文說受訪者詳述到可以分類的軟體有 100 件，圖 3 統計的是 140 件，報告沒有說明兩個數字的差別。員工自己留下的價值，圖 2 是 7%，正文寫的是十分之一。</p>
+<p>最後是本文的一點觀察，報告沒有這樣說：由上而下與由下而上，報告都寫了失敗的例子；重組這一路，寫到的都是成功或正在進行的案例。所以報告對重組的描述，比較適合讀成「受訪者認為價值較高的方向」，還不能當成已經驗證的解方。</p>
+<h2 id="sec-10">讀完可以帶回團隊的事</h2>
+<p>以下是本文的延伸，不是報告的內容。</p>
+<p><strong>「沒有裁員」和「沒有影響」是兩回事。</strong> 這 58 家公司裡，AI 對就業最普遍的影響是不招人與砍外包，兩者都不會出現在裁員名單上。導入 AI 之後，「決定不補人」有沒有被當成 AI 的影響記下來？</p>
+<p><strong>做得更快之後，先找瓶頸移到哪裡。</strong> 圖 4 排最前面的瓶頸是檢查與審查；圖 2 那 19% 的「沒有價值」裡，也有一部分是效益耗在審查上。寫程式、寫文件變快之後，團隊現在卡在哪裡？有沒有人負責那一關？</p>
+<p><strong>個人做的小工具要有人接。</strong> 誰維護、放在哪裡、資安誰看、做的人請假時還能不能用，這些是共用基礎設施要回答的問題，靠個人回答不了。</p>
+<p><strong>判斷力要有地方練。</strong> 第三家事務所讓資淺律師和資深律師一起改 AI 寫的初稿。新人還有沒有機會自己寫初稿？如果沒有，替代的訓練是什麼？</p>
+<h2 id="sec-11">製作說明：這篇導讀由 AI 模型完成</h2>
+<ul><li>統籌與撰稿：Claude Fable 5.2。</li><li>全文翻譯：Claude Sonnet 分段初譯，Claude Opus 逐段對照原文審校並合併，見<a href="translation-zh.html">譯文頁</a>。譯文是機器翻譯，沒有經過人工校稿，可能有誤，若有出入以原文為準。</li><li>查證：Claude Sonnet 分三路開啟報告引用的來源頁面並抄錄原文，撰稿的模型再對關鍵項目重新開頁複核。採計原則是每項說法都要開得到來源原文；開不到或對不上的，在文中標明、照報告轉述或不寫。</li><li>分析角度：另由 Claude Opus 以 AI 應用的分析框架寫了一份撰稿備忘。文中標明是本文的觀察或延伸的段落屬於這一類，不是報告的主張。</li><li>審稿：由沒有參與撰稿的 Claude Sonnet 分別審查事實與文字，修稿後再由另一個 Claude 模型複查。</li><li>圖片：圖 1 到圖 6 是報告原圖的繁中翻譯版，由 Codex（<code>codex exec</code>）依本文定稿的英中對照表，把原圖上的英文換成繁體中文，資料圖形未更動；原圖版權屬 Anthropic 與原作者。封面是 AI 生成的示意插畫。</li></ul>
+<h2 id="sec-12">來源清單</h2>
+<ul class="sources"><li><a href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener noreferrer">Working with AI</a>，Nathan Wilmers、Maxim Massenkoff、Peter McCrory，Anthropic，2026 年 11 月 23 日。網頁版不含附錄與參考文獻；建議引用格式上的發表機構為 The Anthropic Institute。</li><li><a href="https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf" target="_blank" rel="noopener noreferrer">Working with AI（PDF）</a>，29 頁，含研究方法附錄與參考文獻。本文的圖號依此版本。</li><li><a href="https://www.anthropic.com/research/claude-code-expertise" target="_blank" rel="noopener noreferrer">How Claude Code is used in practice</a>，Anthropic，2026 年 6 月 16 日。報告引用的 Claude Code 使用研究。</li><li><a href="https://www.anthropic.com/legal/aup" target="_blank" rel="noopener noreferrer">Usage Policy</a>，Anthropic，2026 年 11 月 12 日生效。</li><li><a href="https://www.anthropic.com/research/employment-at-anthropic" target="_blank" rel="noopener noreferrer">How employment is changing at Anthropic</a>，Anthropic，2026 年 10 月 16 日。報告談內部調派時連到的文章。</li><li><a href="https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf" target="_blank" rel="noopener noreferrer">Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI</a>，Anders Humlum、Emilie Vestergaard，RFBerlin Discussion Paper 078/26，2026 年。</li><li><a href="https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf" target="_blank" rel="noopener noreferrer">AI-Native Firms</a>，Hyunjin Kim、Rembrand Koning，HBS Working Paper 26-090，2026 年 6 月 9 日。報告談 AI 原生新創雇用較少員工時引用；摘要寫 AI 原生公司比同產業、同期的非 AI 新創小 25%。</li><li><a href="https://fion.ac/jellyfish.pdf" target="_blank" rel="noopener noreferrer">Artificial Intelligence in the Firm: Bottlenecks in Software Production</a>，Fiona Chen、James Stratton，哈佛大學，2026 年 11 月 19 日版。</li><li><a href="https://www.jstor.org/stable/2006600" target="_blank" rel="noopener noreferrer">The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox</a>，Paul A. David，American Economic Review 80(2)，1990 年。本文未取得內文，只照報告的轉述。</li></ul>
+</article></main>
+<footer>
+<p>本頁為對 Anthropic〈Working with AI〉（2026-11-23）的非官方導讀，原文與原圖版權屬 Anthropic 與原作者。本導讀的研究、翻譯、寫作、查證與審稿皆由 AI 模型完成，並非人類分析，未經人工逐句校稿（分工見文末〈製作說明〉）。圖 1 到圖 6 為原圖的繁中翻譯版，由 Codex 把圖上的英文換成繁體中文，資料圖形未更動；封面為 AI 生成的示意插畫。內容資料截至 2026-11-29。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
